@@ -7,7 +7,8 @@
   <meta name="google-site-verification" content="YBIfxheKlR9jPM5XduR9iCFRtVJTuJnFW4SpRUvcc80" />
   <meta name="description" content="Muhammad Ashman Khan: AI engineer, full stack web developer, UI/UX and graphic designer. Custom websites, AI automation, prompt engineering and SEO services.">
   <meta name="author" content="Muhammad Ashman Khan">
-  <meta name="keywords" content="Muhammad Ashman Khan, Ashman Khan, AI engineer, web developer, UI/UX designer, graphic designer, prompt engineer, SEO">
+  <meta name="keywords" content="Muhammad Ashman Khan, Ashman Khan, AI engineer, web developer, UI/UX designer, graphic designer, prompt engineer, SEO, Markezo">
+  <meta name="theme-color" content="#0b0b0b">
   <link rel="canonical" href="https://ashmanyousufoffical-alt.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Muhammad Ashman Khan | AI Engineer & Web Developer">
@@ -24,130 +25,173 @@
     "image": "https://ashmanyousufoffical-alt.github.io/profile.jpg",
     "jobTitle": "AI Engineer and Web Developer",
     "email": "mailto:ashmanyousuf.official@gmail.com",
-    "sameAs": ["https://github.com/ashmanyousufoffical-alt"]
+    "sameAs": ["https://github.com/ashmanyousufoffical-alt", "https://ashmanyousufoffical-alt.github.io/Markezo/"]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="glow glow-1"></div>
-  <div class="glow glow-2"></div>
+  <a class="skip" href="#about">Skip to content</a>
 
-  <header class="nav-wrap">
-    <nav class="nav">
-      <a href="#home" class="logo">Ashman<span>.</span></a>
+  <header class="topbar">
+    <a href="#home" class="brand">MUHAMMAD ASHMAN KHAN <span aria-hidden="true">&reg;</span></a>
+    <nav class="nav" aria-label="Main">
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta-mobile">Get in touch</a></li>
       </ul>
-      <div class="nav-actions">
-        <button id="themeToggle" class="icon-btn" aria-label="Switch dark or light theme"><span id="themeIcon">☀️</span></button>
-        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
-      </div>
     </nav>
+    <div class="top-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Switch dark or light theme"><span id="themeIcon">&#9728;</span></button>
+      <a href="#contact" class="top-cta">GET IN TOUCH</a>
+      <button id="menuToggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
   </header>
 
   <main>
     <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero-text">
-        <span class="badge"><i></i> Available for new projects</span>
-        <h1>Hi, I'm <span class="grad">Muhammad Ashman Khan</span></h1>
-        <p class="typed-line">I am an <span id="typed"></span><span class="cursor">|</span></p>
-        <p class="hero-sub">1.5 years of experience building smart websites, clean designs and AI-powered automation for businesses and creators.</p>
-        <div class="hero-buttons">
-          <a href="#contact" class="btn primary">Hire Me</a>
-          <a href="#services" class="btn ghost">View Services</a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="photo-ring">
-          <div class="photo">
-            <span class="initials">MAK</span>
-            <img src="profile.jpg" alt="Muhammad Ashman Khan" onerror="this.remove()">
-          </div>
-        </div>
-        <div class="float-chip c1">🤖 AI Engineer</div>
-        <div class="float-chip c2">💻 Web Developer</div>
-        <div class="float-chip c3">🎨 Designer</div>
-      </div>
+      <h1 class="mega">
+        <span class="sr">Muhammad Ashman Khan, </span>
+        <span class="line">AI</span>
+        <span class="line">ENGINEER</span>
+        <span class="line">&amp; WEB</span>
+        <span class="line">DEVELOPER</span>
+      </h1>
+
+      <img class="cutout" src="ashman-cutout.webp" alt="Muhammad Ashman Khan" width="735" height="795" fetchpriority="high">
+
+      <ul class="slash-list" aria-label="Specialties">
+        <li>/ FULL STACK WEB</li>
+        <li>/ AI AUTOMATION</li>
+        <li>/ UI/UX &amp; GRAPHIC DESIGN</li>
+      </ul>
+
+      <svg class="asterisk" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><rect x="43" y="4" width="14" height="92" rx="7"/><rect x="43" y="4" width="14" height="92" rx="7" transform="rotate(60 50 50)"/><rect x="43" y="4" width="14" height="92" rx="7" transform="rotate(120 50 50)"/></g></svg>
+
+      <p class="based"><i class="dot"></i> BASED IN PAKISTAN</p>
     </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>AI ENGINEER</span><b>&#10033;</b><span>WEB DEVELOPER</span><b>&#10033;</b><span>UI/UX DESIGNER</span><b>&#10033;</b><span>GRAPHIC DESIGNER</span><b>&#10033;</b><span>PROMPT ENGINEER</span><b>&#10033;</b><span>SEO OPTIMIZER</span><b>&#10033;</b>
+        <span>AI ENGINEER</span><b>&#10033;</b><span>WEB DEVELOPER</span><b>&#10033;</b><span>UI/UX DESIGNER</span><b>&#10033;</b><span>GRAPHIC DESIGNER</span><b>&#10033;</b><span>PROMPT ENGINEER</span><b>&#10033;</b><span>SEO OPTIMIZER</span><b>&#10033;</b>
+      </div>
+    </div>
 
     <!-- ABOUT -->
     <section class="section reveal" id="about">
-      <h2 class="section-title">About <span class="grad">Me</span></h2>
-      <div class="about-grid">
-        <div class="glass about-text">
-          <p>
-            Hi, I am Muhammad Ashman Khan. I combine web development, design and artificial intelligence
-            to build products that look good and work well. From custom websites to automation and
-            prompt engineering, I help businesses and creators grow online.
-          </p>
-        </div>
-        <div class="stats">
-          <div class="glass stat"><h3 data-count="1.5">0</h3><p>Years Experience</p></div>
-          <div class="glass stat"><h3 data-count="7">0</h3><p>Core Services</p></div>
-          <div class="glass stat"><h3 data-count="8">0</h3><p>Skill Areas</p></div>
-        </div>
+      <p class="eyebrow">/ 01 &mdash; ABOUT</p>
+      <p class="statement">
+        I combine <em>web development</em>, <em>design</em> and <em>artificial intelligence</em> to build products that look good and work well. From custom websites to automation and prompt engineering, I help businesses and creators grow online.
+      </p>
+      <div class="stats">
+        <div class="stat"><h3><span data-count="1.5">0</span><sup>+</sup></h3><p>Years of experience</p></div>
+        <div class="stat"><h3><span data-count="7">0</span></h3><p>Core services</p></div>
+        <div class="stat"><h3><span data-count="8">0</span></h3><p>Skill areas</p></div>
       </div>
     </section>
 
     <!-- SERVICES -->
     <section class="section reveal" id="services">
-      <h2 class="section-title">My <span class="grad">Services</span></h2>
-      <div class="cards">
-        <article class="glass card"><div class="card-icon">💻</div><h3>Full Stack Web Development</h3><p>Fast, responsive websites and web apps, from the design to the working code.</p></article>
-        <article class="glass card"><div class="card-icon">🌐</div><h3>Custom Websites</h3><p>Websites built around your brand and your goals, not a copy-paste template.</p></article>
-        <article class="glass card"><div class="card-icon">🤖</div><h3>AI Integration &amp; Automation</h3><p>Add AI to your product and automate the boring, repeated work.</p></article>
-        <article class="glass card"><div class="card-icon">✍️</div><h3>Prompt Engineering</h3><p>Clear, reliable prompts that give better and more consistent AI results.</p></article>
-        <article class="glass card"><div class="card-icon">🎯</div><h3>UI/UX Designing</h3><p>Simple, friendly interfaces that people enjoy using.</p></article>
-        <article class="glass card"><div class="card-icon">🎨</div><h3>Graphic Designing</h3><p>Logos, social media posts and branding made in Canva Pro and more.</p></article>
-        <article class="glass card"><div class="card-icon">🔍</div><h3>SEO Optimization</h3><p>Rank higher on search engines and reach the right people.</p></article>
-      </div>
+      <p class="eyebrow">/ 02 &mdash; SERVICES</p>
+      <h2 class="title">WHAT I<br>CAN DO FOR YOU</h2>
+      <ul class="rows">
+        <li class="row"><span class="num">01</span><h3>Full Stack Web Development</h3><p>Fast, responsive websites and web apps, from the design to the working code.</p><span class="arrow" aria-hidden="true">&#8599;</span></li>
+        <li class="row"><span class="num">02</span><h3>Custom Websites</h3><p>Websites built around your brand and your goals, not a copy-paste template.</p><span class="arrow" aria-hidden="true">&#8599;</span></li>
+        <li class="row"><span class="num">03</span><h3>AI Integration &amp; Automation</h3><p>Add AI to your product and automate the boring, repeated work.</p><span class="arrow" aria-hidden="true">&#8599;</span></li>
+        <li class="row"><span class="num">04</span><h3>Prompt Engineering</h3><p>Clear, reliable prompts that give better and more consistent AI results.</p><span class="arrow" aria-hidden="true">&#8599;</span></li>
+        <li class="row"><span class="num">05</span><h3>UI/UX Designing</h3><p>Simple, friendly interfaces that people enjoy using.</p><span class="arrow" aria-hidden="true">&#8599;</span></li>
+        <li class="row"><span class="num">06</span><h3>Graphic Designing</h3><p>Logos, social media posts and branding made in Canva Pro and more.</p><span class="arrow" aria-hidden="true">&#8599;</span></li>
+        <li class="row"><span class="num">07</span><h3>SEO Optimization</h3><p>Rank higher on search engines and reach the right people.</p><span class="arrow" aria-hidden="true">&#8599;</span></li>
+      </ul>
+    </section>
+
+    <!-- WORK -->
+    <section class="section reveal" id="work">
+      <p class="eyebrow">/ 03 &mdash; SELECTED WORK</p>
+      <h2 class="title">PROJECTS</h2>
+
+      <article class="project">
+        <div class="project-info">
+          <p class="project-tag">FEATURED PROJECT &middot; WEBSITE</p>
+          <h3>MARKEZO</h3>
+          <p class="project-lead">Your whole bazaar, in one place.</p>
+          <p class="project-text">An online bazaar that brings the local shops of Muzaffargarh onto one website: food, grocery, bakery, pharmacy, tailor, beauty, electronics and more. Every shop has its own store page with products, prices and location, and visitors message the shop on WhatsApp with a ready-typed message. Built with SEO, a helper robot and a clean, fast design.</p>
+          <ul class="chips">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>SEO</li><li>WhatsApp ordering</li><li>UI/UX</li>
+          </ul>
+          <p class="project-credit">Designed &amp; built with Shahzaib Arshad Khagga</p>
+          <a class="btn solid" href="https://ashmanyousufoffical-alt.github.io/Markezo/" target="_blank" rel="noopener">VISIT LIVE SITE <span aria-hidden="true">&#8599;</span></a>
+        </div>
+
+        <a class="project-visual" href="https://ashmanyousufoffical-alt.github.io/Markezo/" target="_blank" rel="noopener" aria-label="Open the Markezo website">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>ashmanyousufoffical-alt.github.io/Markezo</span></div>
+            <div class="browser-body">
+              <div class="mk-nav"><b>Markezo</b><span>Stores</span><span>Explore</span><span>FAQ</span></div>
+              <div class="mk-hero">
+                <small>LOCAL SHOPS, ONE ONLINE BAZAAR</small>
+                <strong>Your whole bazaar, in one place</strong>
+              </div>
+              <div class="mk-grid">
+                <div><em>&#127829;</em>Khan Food Point</div>
+                <div><em>&#128722;</em>Khan Karyana</div>
+                <div><em>&#127874;</em>Mama's Bake</div>
+                <div><em>&#128138;</em>Al-Khair Pharmacy</div>
+                <div><em>&#9986;</em>Ali Tailor's</div>
+                <div><em>&#128132;</em>Shade's Beauty</div>
+              </div>
+            </div>
+          </div>
+        </a>
+      </article>
     </section>
 
     <!-- SKILLS -->
     <section class="section reveal" id="skills">
-      <h2 class="section-title">My <span class="grad">Skills</span></h2>
-      <div class="skill-tags">
-        <span>AI Engineer</span>
-        <span>Web Developer</span>
-        <span>UI/UX Designer</span>
-        <span>Graphic Designer</span>
-        <span>Canva Pro Professional</span>
-        <span>SEO Optimizer</span>
-        <span>Prompt Engineer</span>
-        <span>Office Manager</span>
-      </div>
+      <p class="eyebrow">/ 04 &mdash; SKILLS</p>
+      <h2 class="title">TOOLS &amp;<br>EXPERTISE</h2>
+      <ul class="pills">
+        <li>AI Engineer</li>
+        <li>Web Developer</li>
+        <li>UI/UX Designer</li>
+        <li>Graphic Designer</li>
+        <li>Canva Pro Professional</li>
+        <li>SEO Optimizer</li>
+        <li>Prompt Engineer</li>
+        <li>Office Manager</li>
+      </ul>
     </section>
 
     <!-- FAQ -->
     <section class="section reveal" id="faq">
-      <h2 class="section-title">Frequently Asked <span class="grad">Questions</span></h2>
+      <p class="eyebrow">/ 05 &mdash; FAQ</p>
+      <h2 class="title">QUESTIONS<br>PEOPLE ASK</h2>
       <div class="faq-list">
-        <div class="glass faq-item">
+        <div class="faq-item">
           <button class="faq-q" aria-expanded="false">What services do you offer? <span class="faq-sign">+</span></button>
           <div class="faq-a"><p>I offer full stack web development, custom websites, AI integration and automation, prompt engineering, UI/UX design, graphic design and SEO optimization.</p></div>
         </div>
-        <div class="glass faq-item">
+        <div class="faq-item">
           <button class="faq-q" aria-expanded="false">How much experience do you have? <span class="faq-sign">+</span></button>
           <div class="faq-a"><p>I have 1.5 years of hands-on experience working on websites, designs and AI projects.</p></div>
         </div>
-        <div class="glass faq-item">
+        <div class="faq-item">
           <button class="faq-q" aria-expanded="false">How long does a website take? <span class="faq-sign">+</span></button>
           <div class="faq-a"><p>It depends on the size of the project. A simple website can take a few days, and bigger projects take longer. I will give you a clear timeline before we start.</p></div>
         </div>
-        <div class="glass faq-item">
+        <div class="faq-item">
           <button class="faq-q" aria-expanded="false">Can you improve my existing website? <span class="faq-sign">+</span></button>
           <div class="faq-a"><p>Yes. I can redesign it, fix problems, make it faster and mobile friendly, and improve its SEO.</p></div>
         </div>
-        <div class="glass faq-item">
+        <div class="faq-item">
           <button class="faq-q" aria-expanded="false">How can I contact you? <span class="faq-sign">+</span></button>
           <div class="faq-a"><p>The fastest way is WhatsApp. Use the Contact section below and tap the WhatsApp button, or send me an email.</p></div>
         </div>
@@ -155,21 +199,23 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="section reveal" id="contact">
-      <h2 class="section-title">Let's <span class="grad">Work Together</span></h2>
-      <div class="glass contact-box">
-        <p>Have a project in mind? Tap the button and chat with me directly on WhatsApp.</p>
-        <a class="btn whatsapp" href="https://wa.me/923713823176?text=Hello%20Ashman%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
-        <div class="contact-details">
-          <p>📞 <a href="tel:+923713823176">0371 3823 176</a></p>
-          <p>✉️ <a href="mailto:ashmanyousuf.official@gmail.com">ashmanyousuf.official@gmail.com</a></p>
-        </div>
+    <section class="section contact reveal" id="contact">
+      <p class="eyebrow">/ 06 &mdash; CONTACT</p>
+      <h2 class="mega-sm">LET'S WORK<br>TOGETHER <svg class="asterisk-sm" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><rect x="43" y="4" width="14" height="92" rx="7"/><rect x="43" y="4" width="14" height="92" rx="7" transform="rotate(60 50 50)"/><rect x="43" y="4" width="14" height="92" rx="7" transform="rotate(120 50 50)"/></g></svg></h2>
+      <p class="avail"><i class="dot"></i> AVAILABLE FOR NEW PROJECTS</p>
+      <p class="contact-sub">Have a project in mind? Tap the button and chat with me directly on WhatsApp.</p>
+      <a class="btn solid big" href="https://wa.me/923713823176?text=Hello%20Ashman%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">CHAT ON WHATSAPP <span aria-hidden="true">&#8599;</span></a>
+      <div class="contact-details">
+        <a href="tel:+923713823176">0371 3823 176</a>
+        <a href="mailto:ashmanyousuf.official@gmail.com">ashmanyousuf.official@gmail.com</a>
+        <a href="https://github.com/ashmanyousufoffical-alt" target="_blank" rel="noopener">github.com/ashmanyousufoffical-alt</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Muhammad Ashman Khan. All rights reserved.</p>
+    <p>&copy; <span id="year"></span> Muhammad Ashman Khan. All rights reserved.</p>
+    <a href="#home">BACK TO TOP &uarr;</a>
   </footer>
 
   <script src="script.js"></script>

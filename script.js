@@ -1,58 +1,41 @@
+// Tell the CSS that JavaScript is running (scroll-reveal only hides things when this is set)
+document.documentElement.classList.add('js');
+
 // ---------- THEME TOGGLE (dark / light) ----------
 const root = document.documentElement;
 const themeToggle = document.getElementById('themeToggle');
 const themeIcon = document.getElementById('themeIcon');
+const themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
 function applyTheme(theme) {
   root.setAttribute('data-theme', theme);
-  themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+  // sun = tap to go light, moon = tap to go dark
+  themeIcon.textContent = theme === 'dark' ? '☀' : '☾';
+  if (themeColorMeta) themeColorMeta.setAttribute('content', theme === 'dark' ? '#0b0b0b' : '#ece7de');
   try { localStorage.setItem('theme', theme); } catch (e) {}
 }
 
 let savedTheme = null;
 try { savedTheme = localStorage.getItem('theme'); } catch (e) {}
-
-applyTheme(savedTheme || 'dark');
+applyTheme(savedTheme === 'light' ? 'light' : 'dark');
 
 themeToggle.addEventListener('click', () => {
-  const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-  applyTheme(next);
+  applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
 });
 
 // ---------- MOBILE MENU ----------
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
-menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => navLinks.classList.remove('open'));
-});
-
-// ---------- TYPING EFFECT ----------
-const roles = ['AI Engineer', 'Web Developer', 'UI/UX Designer', 'Graphic Designer', 'Prompt Engineer', 'SEO Optimizer'];
-const typedEl = document.getElementById('typed');
-let roleIndex = 0, charIndex = 0, deleting = false;
-
-function typeLoop() {
-  const current = roles[roleIndex];
-  typedEl.textContent = current.substring(0, charIndex);
-
-  if (!deleting && charIndex < current.length) {
-    charIndex++;
-    setTimeout(typeLoop, 90);
-  } else if (!deleting) {
-    deleting = true;
-    setTimeout(typeLoop, 1400);
-  } else if (charIndex > 0) {
-    charIndex--;
-    setTimeout(typeLoop, 45);
-  } else {
-    deleting = false;
-    roleIndex = (roleIndex + 1) % roles.length;
-    setTimeout(typeLoop, 300);
-  }
+function setMenu(open) {
+  navLinks.classList.toggle('open', open);
+  menuToggle.classList.toggle('open', open);
+  menuToggle.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
 }
-typeLoop();
+menuToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+window.addEventListener('resize', () => { if (window.innerWidth > 760) setMenu(false); });
 
 // ---------- FAQ ACCORDION ----------
 document.querySelectorAll('.faq-item').forEach(item => {
@@ -84,7 +67,7 @@ const revealObserver = new IntersectionObserver((entries) => {
       revealObserver.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold: 0.08 });
 
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
