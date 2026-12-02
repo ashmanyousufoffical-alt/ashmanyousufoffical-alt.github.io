@@ -11,7 +11,7 @@ function applyTheme(theme) {
   root.setAttribute('data-theme', theme);
   // sun = tap to go light, moon = tap to go dark
   themeIcon.textContent = theme === 'dark' ? '☀' : '☾';
-  if (themeColorMeta) themeColorMeta.setAttribute('content', theme === 'dark' ? '#0b0b0b' : '#ece7de');
+  if (themeColorMeta) themeColorMeta.setAttribute('content', theme === 'dark' ? '#0a0a0b' : '#f4f0ea');
   try { localStorage.setItem('theme', theme); } catch (e) {}
 }
 
