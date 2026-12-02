@@ -98,3 +98,72 @@ document.querySelectorAll('[data-count]').forEach(el => countObserver.observe(el
 
 // ---------- FOOTER YEAR ----------
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// ---------- CONTACT FORM (checks every field before sending) ----------
+const form = document.getElementById('contactForm');
+const statusEl = document.getElementById('formStatus');
+const MY_EMAIL = 'ashmanyousuf.offical@gmail.com';
+
+// one rule per field: returns an error message, or '' when the value is fine
+const rules = {
+  name(v) {
+    if (!v) return 'Please enter your name.';
+    if (v.length < 2) return 'Your name is too short.';
+    if (!/^[A-Za-z\u00C0-\u024F .'-]+$/.test(v)) return 'Use letters only in your name.';
+    return '';
+  },
+  email(v) {
+    if (!v) return 'Please enter your email.';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Enter a valid email, like name@example.com.';
+    return '';
+  },
+  subject(v) { return v ? '' : 'Please choose a subject.'; },
+  message(v) {
+    if (!v) return 'Please write a message.';
+    if (v.length < 15) return 'Please write at least 15 characters so I understand your idea.';
+    if (v.length > 1000) return 'Please keep the message under 1000 characters.';
+    return '';
+  }
+};
+
+function checkField(input) {
+  const field = input.closest('.field');
+  const msg = rules[input.name](input.value.trim());
+  field.classList.toggle('invalid', Boolean(msg));
+  input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+  field.querySelector('.err').textContent = msg;
+  return !msg;
+}
+
+if (form) {
+  const inputs = Array.from(form.querySelectorAll('input, select, textarea'));
+  inputs.forEach(input => {
+    input.addEventListener('blur', () => checkField(input));
+    input.addEventListener('input', () => { if (input.closest('.field').classList.contains('invalid')) checkField(input); });
+  });
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    statusEl.className = 'form-status';
+    statusEl.textContent = '';
+
+    const results = inputs.map(checkField);
+    if (results.includes(false)) {
+      statusEl.className = 'form-status bad';
+      statusEl.textContent = 'Please fix the highlighted fields and try again.';
+      inputs[results.indexOf(false)].focus();
+      return;
+    }
+
+    // all fields are valid: open the visitor's email app with the message ready to send
+    const data = Object.fromEntries(inputs.map(i => [i.name, i.value.trim()]));
+    const body = 'Name: ' + data.name + '\nEmail: ' + data.email + '\n\n' + data.message;
+    window.location.href = 'mailto:' + MY_EMAIL +
+      '?subject=' + encodeURIComponent('Portfolio enquiry: ' + data.subject) +
+      '&body=' + encodeURIComponent(body);
+
+    statusEl.className = 'form-status ok';
+    statusEl.textContent = 'Thank you, ' + data.name.split(' ')[0] + '! Your email app is opening. Press send there to finish.';
+    form.reset();
+  });
+}
