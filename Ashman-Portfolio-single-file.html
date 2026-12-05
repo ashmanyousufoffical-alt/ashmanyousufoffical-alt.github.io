@@ -1190,6 +1190,10 @@ window.SITE_CONFIG = {
   'use strict';
   var ctx = null;
   var enabled = true;
+  var unlocked = false; // browsers only allow audio after the visitor has clicked or pressed a key
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) {
+    window.addEventListener(ev, function () { unlocked = true; }, { once: true, passive: true });
+  });
   try { enabled = localStorage.getItem('sound') !== 'off'; } catch (e) {}
 
   function getCtx() {
@@ -1229,7 +1233,7 @@ window.SITE_CONFIG = {
 
   window.Sound = {
     get enabled() { return enabled; },
-    play: function (name) { if (enabled && sounds[name]) sounds[name](); },
+    play: function (name) { if (enabled && unlocked && sounds[name]) sounds[name](); },
     set: function (on) {
       enabled = !!on;
       try { localStorage.setItem('sound', enabled ? 'on' : 'off'); } catch (e) {}
@@ -1238,7 +1242,7 @@ window.SITE_CONFIG = {
         btn.setAttribute('aria-pressed', String(enabled));
         btn.setAttribute('aria-label', 'Sound effects: ' + (enabled ? 'on' : 'off'));
       }
-      if (enabled) sounds.click();
+      if (enabled) { unlocked = true; sounds.click(); }
     },
     toggle: function () { this.set(!enabled); return enabled; }
   };
