@@ -1,0 +1,16 @@
+# Cloudflare Worker settings for the portfolio chatbot.
+# Deploy with:  npx wrangler deploy      (from this folder)
+# Add the secret key with:  npx wrangler secret put AI_API_KEY
+name = "ashman-portfolio-chat"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+# Which AI provider to use: "anthropic", "gemini" or "openai" (openai = any OpenAI-compatible API such as Groq)
+AI_PROVIDER = "gemini"
+# Model name: copy it from your provider's documentation
+AI_MODEL = "gemini-2.5-flash"
+# Only needed when AI_PROVIDER = "openai", for example "https://api.groq.com/openai/v1"
+AI_BASE_URL = ""
+# Websites allowed to call this server (no trailing slash). Add your own domain if you get one.
+ALLOWED_ORIGINS = "https://ashmanyousufoffical-alt.github.io,http://localhost:8080,http://127.0.0.1:8080"
