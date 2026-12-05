@@ -6,8 +6,7 @@
 window.SITE_CONFIG = {
   // 1) AI CHATBOT: paste your deployed chat server address here (see README, "Chatbot setup").
   //    Example: "https://ashman-chat.your-name.workers.dev/chat"
-  CHAT_API_URL: "https://ashman-portfolio-chat.ashmanyousuf-offical.workers.dev/chat",
-
+CHAT_API_URL: "https://ashman-chat.vercel.app/api/chat"
   // 2) CONTACT FORM: free access key from https://web3forms.com (enter your email there, they email you the key).
   //    The key is safe to be public: it can only send mail to YOUR address.
   //    While this is empty, the form falls back to opening the visitor's email app.
