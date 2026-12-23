@@ -26,6 +26,7 @@
     { g: 'Projects', t: 'Markezo', s: 'Marketplace', i: 'go', run: gallery(0) },
     { g: 'Projects', t: "Mama's Bake", s: 'E-commerce', i: 'go', run: gallery(1) },
     { g: 'Projects', t: 'NextGen Academy', s: 'Education', i: 'go', run: gallery(2) },
+    { g: 'Projects', t: 'Code Canvas', s: 'AI', i: 'go', run: gallery(3) },
     { g: 'Actions', t: 'Ask the AI assistant', s: 'Chat', i: 'act', run: function () { setTimeout(function () { window.Site.openChat(); }, 60); } },
     { g: 'Actions', t: 'Download resume', s: 'PDF', i: 'act', run: function () { var a = document.createElement('a'); a.href = 'assets/Muhammad-Ashman-Khan-Resume.pdf'; a.download = ''; document.body.appendChild(a); a.click(); a.remove(); } },
     { g: 'Actions', t: 'Send an email', s: cfg.EMAIL, i: 'ext', run: function () { window.location.href = 'mailto:' + cfg.EMAIL; } },

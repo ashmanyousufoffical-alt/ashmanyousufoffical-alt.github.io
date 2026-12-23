@@ -262,7 +262,7 @@ body.is-loading .ht-line > span { animation-play-state: paused; }
 .chip { cursor: pointer; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); transition: all 0.25s; }
 .chip:hover { border-color: var(--red); color: var(--fg); }
 .chip.is-active { background: var(--red); border-color: var(--red); color: #fff; }
-.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.8vw, 26px); }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(14px, 1.8vw, 26px); }
 .pcard { padding: 10px; display: flex; flex-direction: column; transition: transform 0.4s var(--ease), border-color 0.3s, opacity 0.35s, box-shadow 0.4s; }
 .pcard:hover { transform: translateY(-6px); border-color: color-mix(in srgb, var(--red) 70%, var(--glass-line)); box-shadow: 0 30px 70px -30px var(--red-glow), var(--shadow); }
 .pcard.is-hidden { display: none; }
@@ -307,6 +307,12 @@ body.is-loading .ht-line > span { animation-play-state: paused; }
 .ng-btns { display: flex; gap: 2.4cqw; }
 .ng-btns span { font-size: 3.2cqw; font-weight: 700; padding: 1.8cqw 5cqw; border-radius: 999px; background: #fff; color: #0e2a5c; }
 .ng-btns span + span { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.6); }
+.thumb-cc { background: linear-gradient(150deg, #120b24, #3a1d6e); color: #fff; padding: 6cqw; display: flex; flex-direction: column; justify-content: space-between; }
+.cc-nav { display: flex; justify-content: space-between; align-items: center; font-size: 3cqw; color: rgba(255, 255, 255, 0.75); }
+.cc-nav b { font-family: var(--display); font-weight: 800; font-stretch: 90%; font-size: 4.8cqw; color: #fff; }
+.thumb-cc strong { display: block; font-family: var(--display); font-weight: 800; font-stretch: 85%; font-size: 11cqw; line-height: 0.95; }
+.cc-prompt { display: flex; justify-content: space-between; align-items: center; gap: 2cqw; padding: 1.6cqw 1.6cqw 1.6cqw 4cqw; font-size: 3.2cqw; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 999px; background: rgba(255, 255, 255, 0.08); }
+.cc-prompt i { font-style: normal; font-weight: 700; padding: 1.6cqw 4cqw; border-radius: 999px; background: #fff; color: #2a1452; }
 
 /* ---------- 9. CAPABILITIES + TOOLS ---------- */
 .cap-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: start; }
